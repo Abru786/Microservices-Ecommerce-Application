@@ -1,0 +1,49 @@
+2026-05-05 17:42:29 INFO  eureka-server - Starting ServiceRegistoryApplicationTests using Java 17.0.12 with PID 20012 (started by user in D:\ecommerce\service-Registory)
+2026-05-05 17:42:29 INFO  eureka-server - No active profile set, falling back to 1 default profile: "default"
+2026-05-05 17:42:31 INFO  eureka-server - BeanFactory id=4b80b383-f41c-3098-95a9-a7e3b6b86d7b
+2026-05-05 17:42:32 INFO  eureka-server - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-05-05 17:42:34 WARN  eureka-server - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-05-05 17:42:34 INFO  eureka-server - Setting initial instance status as: STARTING
+2026-05-05 17:42:34 INFO  eureka-server - Initializing Eureka in region us-east-1
+2026-05-05 17:42:34 INFO  eureka-server - Client configured to neither register nor query for data.
+2026-05-05 17:42:34 INFO  eureka-server - Discovery Client initialized at timestamp 1777983154584 with initial instances count: 0
+2026-05-05 17:42:34 INFO  eureka-server - Initializing ...
+2026-05-05 17:42:34 INFO  eureka-server - Adding new peer nodes [http://localhost:8761/eureka/]
+2026-05-05 17:42:35 INFO  eureka-server - Using JSON encoding codec LegacyJacksonJson
+2026-05-05 17:42:35 INFO  eureka-server - Using JSON decoding codec LegacyJacksonJson
+2026-05-05 17:42:35 INFO  eureka-server - Using XML encoding codec XStreamXml
+2026-05-05 17:42:35 INFO  eureka-server - Using XML decoding codec XStreamXml
+2026-05-05 17:42:35 INFO  eureka-server - Replica node URL:  http://localhost:8761/eureka/
+2026-05-05 17:42:35 INFO  eureka-server - Finished initializing remote region registries. All known remote regions: []
+2026-05-05 17:42:35 INFO  eureka-server - Initialized
+2026-05-05 17:42:35 INFO  eureka-server - Exposing 1 endpoint beneath base path '/actuator'
+2026-05-05 17:42:35 INFO  eureka-server - Registering application EUREKA-SERVER with eureka with status UP
+2026-05-05 17:42:35 INFO  eureka-server - isAws returned false
+2026-05-05 17:42:35 INFO  eureka-server - Initialized server context
+2026-05-05 17:42:35 INFO  eureka-server - Got 1 instances from neighboring DS node
+2026-05-05 17:42:35 INFO  eureka-server - Renew threshold is: 1
+2026-05-05 17:42:35 INFO  eureka-server - Changing status to UP
+2026-05-05 17:42:35 INFO  eureka-server - Started ServiceRegistoryApplicationTests in 7.08 seconds (process running for 8.553)
+2026-05-05 17:42:35 INFO  eureka-server - Started Eureka Server
+2026-05-05 17:42:36 INFO  eureka-server - Unregistering application EUREKA-SERVER with eureka with status DOWN
+2026-05-05 17:42:36 INFO  eureka-server - Shutting down Eureka Server..
+2026-05-05 17:42:36 INFO  eureka-server - Shutting down ...
+2026-05-05 17:42:36 INFO  eureka-server - Shut down
+2026-05-05 17:42:36 INFO  eureka-server - Eureka Service is now shutdown...
+2026-05-05 17:42:36 INFO  eureka-server - Shutting down ...
+2026-05-05 17:42:36 INFO  eureka-server - Shut down
+2026-05-05 17:42:36 ERROR eureka-server - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-05-05 17:42:36 INFO  eureka-server - Shutting down DiscoveryClient ...
+2026-05-05 17:42:36 INFO  eureka-server - Completed shut down of DiscoveryClient

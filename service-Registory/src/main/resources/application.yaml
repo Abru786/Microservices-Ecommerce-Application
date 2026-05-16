@@ -1,0 +1,32 @@
+server:
+  port: 8761
+
+spring:
+  application:
+    name: eureka-server
+
+# ✅ logging added
+logging:
+  level:
+    root: INFO
+    in.ms.service_Registory: INFO
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+
+
+
+#spring:
+#  application:
+#    name: service-Registory
+#
+#server:
+#  port: 8761
+#
+#eureka:
+#  client:
+#    register-with-eureka: false
+#    fetch-registry: false
